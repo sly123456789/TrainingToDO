@@ -1,10 +1,10 @@
- import CheckboxList from "./TasksList";
+import CheckboxList from "./TasksList";
 
-export default function HomePage () {
+export default function HomePage() {
     return (
         <>
-        <h1>To Do List</h1>
-        <CheckboxList/>
+            <h1>To Do List</h1>
+            <CheckboxList />
         </>
-    )
+    );
 }
