@@ -2,10 +2,10 @@ import * as React from "react";
 import { DataGrid } from "@mui/x-data-grid";
 
 const columns = [
-    { field: "title", headerName: "title", flex: 1 },
+    { field: "title", headerName: "Title", flex: 1 },
     {
         field: "status",
-        headerName: "status",
+        headerName: "Status",
         flex: 2,
     },
 ];
@@ -14,22 +14,22 @@ const tasksList = [
     {
         id: 1,
         title: "Morning Workout",
-        status: "in_progress",
+        status: "in progress",
     },
     {
         id: 2,
         title: "Reply to Important Emails",
-        status: "not_started",
+        status: "not started",
     },
     {
         id: 3,
         title: "Finish Project Report",
-        status: "in_progress",
+        status: "in progress",
     },
     {
         id: 4,
         title: "Schedule Doctor Appointment",
-        status: "not_started",
+        status: "not started",
     },
     {
         id: 5,
@@ -39,17 +39,17 @@ const tasksList = [
     {
         id: 6,
         title: "Clean Workspace",
-        status: "not_started",
+        status: "not started",
     },
     {
         id: 7,
         title: "Read 20 Pages of a Book",
-        status: "in_progress",
+        status: "in progress",
     },
     {
         id: 8,
         title: "Plan Weekend Activities",
-        status: "not_started",
+        status: "not started",
     },
     {
         id: 9,
@@ -59,7 +59,7 @@ const tasksList = [
     {
         id: 10,
         title: "Call Family Member",
-        status: "not_started",
+        status: "not started",
     },
 ];
 
@@ -79,6 +79,11 @@ export default function TasksList() {
             }}
             pageSizeOptions={[5]}
             disableRowSelectionOnClick
+            sx={{
+                "& .MuiDataGrid-columnHeaderTitle": {
+                    fontWeight: "bold",
+                },
+            }}
         />
     );
 }
