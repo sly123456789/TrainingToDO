@@ -1,5 +1,6 @@
 import * as React from "react";
 import { DataGrid } from "@mui/x-data-grid";
+import { darken, lighten, styled } from "@mui/material/styles";
 
 const columns = [
     { field: "title", headerName: "Title", flex: 1 },
@@ -82,9 +83,21 @@ export default function TasksList() {
             }}
             pageSizeOptions={[5]}
             disableRowSelectionOnClick
+            getRowClassName={(params) =>
+                `super-app-theme--${params.row.status.trim()}`
+            }
             sx={{
                 "& .MuiDataGrid-columnHeaderTitle": {
                     fontWeight: "bold",
+                },
+                "& .super-app-theme--Done": {
+                    backgroundColor: "#2ad95e",
+                },
+                "& .super-app-theme--In.progress": {
+                    backgroundColor: "#d9cd2a",
+                },
+                "& .super-app-theme--Not.started": {
+                    backgroundColor: "#2ab6d9",
                 },
             }}
         />
