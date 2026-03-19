@@ -7,6 +7,9 @@ const columns = [
         field: "status",
         headerName: "Status",
         flex: 2,
+        editable: true,
+        type: "singleSelect",
+        valueOptions: ["Not started", "In progress", "Done"],
     },
 ];
 
@@ -14,52 +17,52 @@ const tasksList = [
     {
         id: 1,
         title: "Morning Workout",
-        status: "in progress",
+        status: "In progress",
     },
     {
         id: 2,
         title: "Reply to Important Emails",
-        status: "not started",
+        status: "Not started",
     },
     {
         id: 3,
         title: "Finish Project Report",
-        status: "in progress",
+        status: "In progress",
     },
     {
         id: 4,
         title: "Schedule Doctor Appointment",
-        status: "not started",
+        status: "Not started",
     },
     {
         id: 5,
         title: "Buy Groceries",
-        status: "done",
+        status: "Done",
     },
     {
         id: 6,
         title: "Clean Workspace",
-        status: "not started",
+        status: "Not started",
     },
     {
         id: 7,
         title: "Read 20 Pages of a Book",
-        status: "in progress",
+        status: "In progress",
     },
     {
         id: 8,
         title: "Plan Weekend Activities",
-        status: "not started",
+        status: "Not started",
     },
     {
         id: 9,
         title: "Backup Computer Files",
-        status: "done",
+        status: "Done",
     },
     {
         id: 10,
         title: "Call Family Member",
-        status: "not started",
+        status: "Not started",
     },
 ];
 
